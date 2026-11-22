@@ -9,54 +9,28 @@
     enable = true;
     settings = {
       bar = {
-        barType = "simple";
-        density = "compact";
-        position = "top";
-        showCapsule = false;
         widgets = {
-          left = [
-            {
-              id = "ControlCenter";
-              useDistroLogo = true;
-            }
-            {
-              id = "Network";
-            }
-            {
-              id = "Bluetooth";
-            }
-          ];
-          center = [
-            {
-              hideUnoccupied = false;
-              id = "Workspace";
-              labelMode = "none";
-            }
-          ];
-          right = [
-            {
-              alwaysShowPercentage = false;
-              id = "Battery";
-              warningThreshold = 30;
-            }
-            {
-              formatHorizontal = "HH:mm";
-              formatVertical = "HH mm";
-              id = "Clock";
-              useMonospacedFont = true;
-              usePrimaryColor = true;
-            }
-          ];
+          background_opacity = 0.5;
+          center = [ "clock" ];
+          end = [ "media" "tray" "notifications" "clipboard" "network" "volume" "battery" "control-center" "session" ];
+          start = [ "launcher" "workspaces" ];
         };
       };
-      colorSchemes.predefinedScheme = "Monochrome";
-      general = {
-        avatarImage = "/home/drfoobar/.face";
-        radiusRatio = 0.2;
-      };
       location = {
-        monthBeforeDay = true;
-        name = "Tokyo, Japan";
+        address = "Tokyo, Japan";
+      };
+      widgets = {
+        clock = {
+          font_weight = 700;
+          format = "{:%Y-%m-%d %H:%M}";
+        };
+
+        network = {
+          show_label = false;
+        };
+      };
+      theme = {
+        builtin = "Tokyo-Night";
       };
     };
   };
