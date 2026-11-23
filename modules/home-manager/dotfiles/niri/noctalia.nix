@@ -1,13 +1,23 @@
-{ inputs, ... }:
+{ pkgs, inputs, config, ... }:
 
 {
   imports = [
     inputs.noctalia.homeModules.default
   ];
 
+  home.packages = with pkgs; [
+    cosmic-wallpapers
+    pop-wallpapers
+    pop-hp-wallpapers
+  ];
+
   programs.noctalia = {
     enable = true;
     settings = {
+      wallpaper = {
+        default = "${config.xdg.stateHome}/home-manager/gcroots/current-home/home-path/share/backgrounds/pop-hp/tesseract-blue.png";
+        directory = "${config.xdg.stateHome}/home-manager/gcroots/current-home/home-path/share/backgrounds/";
+      };
       bar = {
         widgets = {
           background_opacity = 0.5;
