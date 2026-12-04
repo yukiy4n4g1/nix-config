@@ -30,6 +30,11 @@ vim.opt.showcmd = true
 vim.opt.hlsearch = true
 vim.opt.incsearch = true
 
+-- wrap
+vim.opt.wrap = true
+vim.opt.linebreak = true
+vim.opt.breakindent = true
+
 local keymap = vim.keymap
 
 keymap.set('n', 'j', 'gj')
