@@ -24,6 +24,10 @@
     noctalia = {
       url = "github:noctalia-dev/noctalia-shell";
     };
+
+    herdr-nix = {
+      url = "github:herdrdev/herdr-nix";
+    };
   };
 
   outputs = inputs@{ nixpkgs, nixpkgs-unstable, home-manager, home-manager-unstable, nixos-wsl, ... }: {
@@ -87,6 +91,9 @@
           home-manager-unstable.nixosModules.home-manager {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
+            home-manager.extraSpecialArgs = {
+              inherit inputs;
+            };
 
             home-manager.users.yukiy4n4g1 = import ./modules/home-manager/wsl.nix;
           }
@@ -105,7 +112,10 @@
 
       darwin = home-manager-unstable.lib.homeManagerConfiguration {
         pkgs = nixpkgs-unstable.legacyPackages.aarch64-darwin;
-        extraSpecialArgs = { pkgs-unstable = nixpkgs-unstable; };
+        extraSpecialArgs = {
+          inherit inputs;
+          pkgs-unstable = nixpkgs-unstable;
+        };
         modules = [
           ./modules/home-manager/darwin.nix
         ];

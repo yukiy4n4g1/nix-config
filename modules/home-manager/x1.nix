@@ -26,6 +26,7 @@
     ./dotfiles/starship.nix
     ./dotfiles/yazi.nix
     ./dotfiles/zellij.nix
+    ./dotfiles/herdr.nix
     ./dotfiles/antigravity.nix
   ];
 }
