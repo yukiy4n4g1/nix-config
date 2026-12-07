@@ -22,6 +22,7 @@
     ./dotfiles/helix/default.nix
     ./dotfiles/lazygit.nix
     ./dotfiles/opencode.nix
+    ./dotfiles/codex.nix
     ./dotfiles/cli-packages.nix
     ./dotfiles/starship.nix
     ./dotfiles/yazi.nix
