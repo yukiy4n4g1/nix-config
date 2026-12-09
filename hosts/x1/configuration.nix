@@ -128,9 +128,10 @@
   services.tlp = {
     enable = true;
     settings = {
-      CPU_ENERGY_PERF_POLICY_ON_BAT = "balance_power";
+      CPU_ENERGY_PERF_POLICY_ON_BAT = "powersave";
+      PLATFORM_PROFILE_ON_BAT = "low-poer";
 
-      START_CHARGE_THRESH_BAT0 = 50;
+      START_CHARGE_THRESH_BAT0 = 60;
       STOP_CHARGE_THRESH_BAT0 = 80;
     };
   };
