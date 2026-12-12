@@ -199,6 +199,9 @@
   security.polkit.enable = true;
   security.pam.services.swaylock = {};
 
+  # Synaptics Prometheus MIS Touch Fingerprint Reader (06cb:00bd)
+  services.fprintd.enable = true;
+
   services.upower.enable = true; # for ashell
 
   hardware.bluetooth.enable = true;
