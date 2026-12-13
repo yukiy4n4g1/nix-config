@@ -53,12 +53,13 @@ input {
     trackpoint {
         // off
         // natural-scroll
-        accel-speed 0
         // accel-profile "flat"
         // scroll-method "on-button-down"
         // scroll-button 273
         // scroll-button-lock
         // middle-emulation
+        accel-speed -0.4
+        accel-profile "adaptive"
     }
 
     // Uncomment this to make the mouse warp to the center of newly focused windows.

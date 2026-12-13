@@ -211,7 +211,6 @@
 
   hardware.trackpoint = {
     enable = true;
-    sensitivity = 128;
     speed = 255;
   };
 
